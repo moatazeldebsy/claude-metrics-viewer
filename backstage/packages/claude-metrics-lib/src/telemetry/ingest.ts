@@ -25,7 +25,8 @@ const digest = (s: string) => createHash("sha256").update(s).digest();
 
 /** Constant-time comparison against every configured token. */
 function tokenMatches(authorization: string | undefined, tokens: string[]): boolean {
-  const match = /^bearer\s+(.+)$/i.exec(authorization?.trim() ?? "");
+  // `\S` keeps the whitespace and the token from overlapping, so a long run of spaces can't backtrack.
+  const match = /^bearer\s+(\S.*)$/i.exec(authorization?.trim() ?? "");
   if (!match) return false;
   const given = digest(match[1]!.trim());
   let ok = false;

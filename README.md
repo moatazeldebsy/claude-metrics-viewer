@@ -6,7 +6,7 @@ A dashboard for your Anthropic organization's **Claude Code adoption** and **Cla
 
 It runs on deterministic mock data out of the box. Point it at a real organization with an Admin API key, or have Claude Code send its usage straight to the dashboard over OpenTelemetry, which also works for one person on a Pro or Max plan.
 
-Built with **Nuxt 4** (Vue 3), **Vuetify 3**, **Chart.js** via `vue-chartjs`, and `date-holidays`.
+Built with **Nuxt 4** (Vue 3), **Vuetify 4**, **Chart.js** via `vue-chartjs`, and `date-holidays`.
 
 ## Screenshots
 

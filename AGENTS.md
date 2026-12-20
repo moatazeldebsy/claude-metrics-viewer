@@ -6,7 +6,7 @@ Claude Metrics Viewer is a dashboard for Claude Code adoption and Anthropic API 
 
 | Part | Path | Package manager |
 |---|---|---|
-| Standalone dashboard (Nuxt 4, Vuetify 3, Chart.js) | `app/`, `server/` | npm (repo root) |
+| Standalone dashboard (Nuxt 4, Vuetify 4, Chart.js) | `app/`, `server/` | npm (repo root) |
 | Data layer (framework-free TypeScript) | `backstage/packages/claude-metrics-lib/src/` | Yarn 4 (`backstage/`) |
 | Backstage frontend, backend and common plugins | `backstage/plugins/claude-metrics*` | Yarn 4 (`backstage/`) |
 | Static preview of the plugin | `backstage/preview/` (generated) | – |

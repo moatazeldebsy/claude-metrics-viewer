@@ -42,8 +42,8 @@ onBeforeUnmount(() => clearInterval(poll));
   <v-container max-width="1400" class="py-6">
     <header class="d-flex flex-wrap align-baseline justify-space-between ga-2 mb-4">
       <div>
-        <h1 class="text-h5 font-serif">Claude Metrics Viewer</h1>
-        <p class="text-body-2 text-medium-emphasis">Claude Code adoption and Claude API usage &amp; cost</p>
+        <h1 class="text-headline-small font-serif ma-0">Claude Metrics Viewer</h1>
+        <p class="text-body-medium text-medium-emphasis ma-0">Claude Code adoption and Claude API usage &amp; cost</p>
       </div>
       <div class="d-flex align-center ga-2">
         <v-chip v-if="meta?.dataSource === 'mock'" size="small" color="primary" data-testid="mock-badge">

@@ -43,7 +43,7 @@ watch(debounced, async (text) => {
     @update:model-value="(v: string | null) => emit('update:modelValue', v ?? null)"
   >
     <template #item="{ props: itemProps, item }">
-      <v-list-item v-bind="itemProps" :subtitle="item.raw.department ?? undefined" />
+      <v-list-item v-bind="itemProps" :subtitle="item.department ?? undefined" />
     </template>
   </v-autocomplete>
 </template>

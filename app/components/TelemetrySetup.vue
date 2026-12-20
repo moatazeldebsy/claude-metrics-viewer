@@ -23,16 +23,16 @@ const managed = JSON.stringify(
 
 <template>
   <v-card class="pa-6 mt-4" data-testid="telemetry-setup">
-    <div class="text-h6 font-serif mb-1">Waiting for the first data…</div>
-    <p class="text-body-2 text-medium-emphasis mb-4">
+    <div class="text-title-large font-serif mb-1">Waiting for the first data…</div>
+    <p class="text-body-medium text-medium-emphasis mt-0 mb-4">
       This dashboard reads Claude Code's OpenTelemetry metrics. Point Claude Code at it and run a session; the dashboard appears within a minute of the
       first export. Use one of the tokens from <code>OTEL_INGEST_TOKENS</code>.
     </p>
-    <div class="text-subtitle-2 mb-1">One person: add to your shell profile</div>
-    <pre class="setup-code mb-4">{{ env }}</pre>
-    <div class="text-subtitle-2 mb-1">A team: in Claude Code's managed settings</div>
-    <pre class="setup-code mb-4">{{ managed }}</pre>
-    <p class="text-caption text-medium-emphasis">
+    <div class="text-title-small mb-1">One person: add to your shell profile</div>
+    <pre class="setup-code mt-0 mb-4">{{ env }}</pre>
+    <div class="text-title-small mb-1">A team: in Claude Code's managed settings</div>
+    <pre class="setup-code mt-0 mb-4">{{ managed }}</pre>
+    <p class="text-body-small text-medium-emphasis ma-0">
       Optional: tag each person's data with a department, e.g. <code>OTEL_RESOURCE_ATTRIBUTES="department=Platform"</code>. Prompts and code are never sent or
       stored, only counts, tokens and estimated cost.
     </p>

@@ -112,6 +112,15 @@ describe("ingest before reading the body", () => {
     expect(checkIngestAuth({ contentType: "application/json", authorization: "bearer tok" }, ["tok"])).toBeUndefined();
   });
 
+  it("checkIngestAuth rejects a long run of spaces after 'bearer' in linear time", () => {
+    // Made the old token regex backtrack quadratically (CodeQL js/polynomial-redos). Node rejects CR/LF in real
+    // headers, so this needs a direct call, but the check must stay linear for any caller.
+    const authorization = "bearer" + " ".repeat(16_000) + "\nx\ny";
+    const start = performance.now();
+    expect(checkIngestAuth({ contentType: "application/json", authorization }, ["tok"])?.status).toBe(401);
+    expect(performance.now() - start).toBeLessThan(50);
+  });
+
   it("readBodyCapped returns the bytes under the cap and stops reading once past it", async () => {
     let pulled = 0;
     async function* chunks(n: number) {

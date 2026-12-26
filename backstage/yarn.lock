@@ -4415,7 +4415,7 @@ __metadata:
     jest-canvas-mock: "npm:^2.5.2"
     msw: "npm:^3.0.11"
     react: "npm:^18.0.2"
-    react-chartjs-2: "npm:^5.3.0"
+    react-chartjs-2: "npm:^6.0.2"
     react-dom: "npm:^18.0.2"
     react-router-dom: "npm:^6.30.2"
     react-use: "npm:^17.2.4"
@@ -19072,13 +19072,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-chartjs-2@npm:^5.3.0":
-  version: 5.3.1
-  resolution: "react-chartjs-2@npm:5.3.1"
+"react-chartjs-2@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "react-chartjs-2@npm:6.0.2"
   peerDependencies:
     chart.js: ^4.1.1
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/40fac3fe23a163232d952bf5cd2a14d7baceadea326b57909d5e556ed2481b7cfb177582ac8f39b8dc51ac11f3d19a6127784746f35f5771181ab700110e7326
+  checksum: 10c0/e6ae5b1aa3029942e755ddde252a38c042ce7895d3573878e2c92695e3a5022d58c5f91b3a4bdb2bbc90de67b5c9d418f37c505967b8bb287341c9030b98ce3d
   languageName: node
   linkType: hard
 

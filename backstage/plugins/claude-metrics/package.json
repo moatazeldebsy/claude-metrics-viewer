@@ -67,7 +67,7 @@
     "@moatazeldebsy/backstage-plugin-claude-metrics-common": "workspace:^",
     "@moatazeldebsy/claude-metrics-lib": "workspace:^",
     "chart.js": "^4.6.3",
-    "react-chartjs-2": "^5.3.0",
+    "react-chartjs-2": "^6.0.2",
     "react-use": "^17.2.4"
   },
   "peerDependencies": {

@@ -18,7 +18,7 @@
     "@anthropic-ai/sdk": "^1.5.0",
     "@mdi/font": "^7.4.47",
     "chart.js": "^4.6.3",
-    "date-holidays": "^3.39.2",
+    "date-holidays": "^4.0.1",
     "nuxt": "^4.7.1",
     "vue": "^3.5.48",
     "vue-chartjs": "^5.3.7",

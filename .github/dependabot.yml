@@ -17,10 +17,9 @@ updates:
       # this release; the next one will be proposed. Remove once a newer version is out.
       - dependency-name: "vue-chartjs"
         versions: ["5.3.6"]
+      # Also kept at the same version as backstage/packages/claude-metrics-lib; bump both by hand.
       # 4.x needs Node 26 (it relies on Temporal); CI and the Dockerfile are on Node 24 (#56).
-      # When bumping, update backstage/packages/claude-metrics-lib to the same version.
       - dependency-name: "date-holidays"
-        update-types: ["version-update:semver-major"]
       # typescript-eslint only accepts TypeScript below 6.1, and ESLint crashes on 7 (#57).
       # Remove once it supports 7.
       - dependency-name: "typescript"

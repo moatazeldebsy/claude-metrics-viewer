@@ -59,6 +59,10 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "react-router*"
         update-types: ["version-update:semver-major"]
+      # Yarn 4.13 crashes installing TypeScript 7, which fails the whole Dependabot run, and
+      # typescript-eslint only accepts versions below 6.1. Remove once both support it.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
